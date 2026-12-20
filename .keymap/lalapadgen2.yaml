@@ -233,7 +233,7 @@ layers:
   - ''
   - ''
   - ''
-  - '&zip_dyn_scale ZDS_XY ZDS_INC'
+  - '&studio_unlock'
   - '&zip_dyn_scale ZDS_XY ZDS_DEC'
   - '&zip_dyn_scale ZDS_SC ZDS_INC'
   - '&zip_dyn_scale ZDS_SC ZDS_DEC'
@@ -276,7 +276,3 @@ layers:
   - ''
   - ''
   - ''
-combos:
-- p: [9, 19]
-  k: '-'
-  l: [Default]
