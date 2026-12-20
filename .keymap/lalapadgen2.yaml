@@ -1,0 +1,278 @@
+layout: {zmk_keyboard: lalapadgen2}
+layers:
+  Default:
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - {t: A, h: ⌃/⌘}
+  - {t: S, h: ⊞/⌃}
+  - {t: D, h: '$$mdi:apple-keyboard-option$$'}
+  - {t: F, h: '$$mdi:apple-keyboard-shift$$'}
+  - G
+  - H
+  - {t: J, h: RSHIFT}
+  - {t: K, h: '$$mdi:apple-keyboard-option$$'}
+  - {t: L, h: ⊞/⌃}
+  - {t: ;, h: ⌃/⌘}
+  - {t: Z, h: '$$mdi:apple-keyboard-shift$$'}
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - .
+  - {t: /, h: '$$mdi:apple-keyboard-shift$$'}
+  - ⌃/⌘
+  - (
+  - )
+  - {t: ABC, h: arrow}
+  - {t: '$$mdi:keyboard-space$$', h: sub}
+  - $$mdi:backspace-reverse$$
+  - $$mdi:backspace$$
+  - {t: '$$mdi:keyboard-return$$', h: sub}
+  - {t: あいう, h: arrow}
+  - PrtClip
+  - $$mdi:keyboard-tab$$
+  - ESC
+  - ESC
+  - $$mdi:arrow-right$$
+  - $$mdi:arrow-down$$
+  - $$mdi:arrow-left$$
+  - $$mdi:arrow-up$$
+  - $$mdi:arrow-up$$
+  - $$mdi:arrow-left$$
+  - $$mdi:arrow-down$$
+  - $$mdi:arrow-right$$
+  - ESC
+  - LCLK
+  - RCLK
+  - MCLK
+  - LCLK
+  - RCLK
+  - MCLK
+  - '&mkp MB4'
+  - '&mkp MB5'
+  - Gui+$$mdi:keyboard-tab$$
+  - Gui+D
+  - $$mdi:apple-keyboard-control$$
+  - '&mkp MB4'
+  - '&mkp MB5'
+  - Gui+$$mdi:keyboard-tab$$
+  - Gui+D
+  - $$mdi:apple-keyboard-control$$
+  arrow:
+  - {t: ▽, type: trans}
+  - Ctl+Sft+$$mdi:keyboard-tab$$
+  - '&os_win_up'
+  - Ctl+$$mdi:keyboard-tab$$
+  - {t: ▽, type: trans}
+  - HOME
+  - '&mkp MB4'
+  - $$mdi:arrow-up$$
+  - '&mkp MB5'
+  - PAGE UP
+  - {t: ▽, type: trans}
+  - '&os_win_left'
+  - '&os_win_down'
+  - '&os_win_right'
+  - {t: ▽, type: trans}
+  - END
+  - $$mdi:arrow-left$$
+  - $$mdi:arrow-down$$
+  - $$mdi:arrow-right$$
+  - PAGE DOWN
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  sub:
+  - ''''
+  - '"'
+  - '!'
+  - '{'
+  - '}'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - '='
+  - '@'
+  - '#'
+  - $
+  - '['
+  - ']'
+  - '4'
+  - '5'
+  - '6'
+  - +
+  - '-'
+  - '%'
+  - '&'
+  - '|'
+  - ^
+  - '~'
+  - '1'
+  - '2'
+  - '3'
+  - '*'
+  - /
+  - '`'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ','
+  - .
+  - \
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  system:
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - OUT TOG
+  - '&bt_linux'
+  - '&bt_win'
+  - '&bt_mac'
+  - ''
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - '&sys_reset'
+  - '&bootloader'
+  - BT CLR
+  - ''
+  - ''
+  - F11
+  - F12
+  - ''
+  - ''
+  - ''
+  - '&studio_unlock'
+  - '&zip_dyn_scale ZDS_XY ZDS_DEC'
+  - '&zip_dyn_scale ZDS_SC ZDS_INC'
+  - '&zip_dyn_scale ZDS_SC ZDS_DEC'
+  - '&zip_dyn_scale ZDS_ALL ZDS_RST'
+  - ''
+  - ''
+  - ''
+  - {type: held}
+  - {type: held}
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
