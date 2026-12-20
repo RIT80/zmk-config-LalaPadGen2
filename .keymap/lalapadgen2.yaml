@@ -11,16 +11,16 @@ layers:
   - I
   - O
   - P
-  - A
-  - S
-  - D
-  - F
+  - {t: A, h: '$$mdi:apple-keyboard-control$$'}
+  - {t: S, h: LGUI}
+  - {t: D, h: LALT}
+  - {t: F, h: LSHIFT}
   - G
   - H
-  - J
-  - K
-  - L
-  - {t: '-', h: '='}
+  - {t: J, h: RSHIFT}
+  - {t: K, h: RALT}
+  - {t: L, h: RGUI}
+  - {t: ;, h: '$$mdi:apple-keyboard-control$$'}
   - {t: Z, h: '$$mdi:apple-keyboard-shift$$'}
   - X
   - C
@@ -30,19 +30,19 @@ layers:
   - M
   - ','
   - .
-  - /
+  - {t: /, h: RSHIFT}
   - $$mdi:apple-keyboard-control$$
-  - LWIN
-  - $$mdi:apple-keyboard-option$$
-  - secondary_layer
-  - $$mdi:keyboard-space$$
-  - $$mdi:apple-keyboard-shift$$
+  - (
+  - )
+  - {t: ABC, h: secondary_layer}
+  - {t: '$$mdi:keyboard-space$$', h: tertiary_layer}
+  - $$mdi:backspace-reverse$$
   - $$mdi:backspace$$
-  - $$mdi:keyboard-return$$
-  - tertiary_layer
-  - ABC
-  - あいう
-  - \
+  - {t: '$$mdi:keyboard-return$$', h: tertiary_layer}
+  - {t: あいう, h: secondary_layer}
+  - PRINTSCREEN
+  - $$mdi:keyboard-tab$$
+  - ESC
   - ''
   - $$mdi:arrow-right$$
   - $$mdi:arrow-down$$
@@ -70,48 +70,48 @@ layers:
   - Gui+D
   - $$mdi:apple-keyboard-control$$
   secondary_layer:
-  - '1'
-  - '2'
-  - '3'
-  - '4'
-  - '5'
-  - KP NUMLOCK
+  - {t: ▽, type: trans}
+  - Sft+Ctl+$$mdi:keyboard-tab$$
+  - Gui+$$mdi:arrow-up$$
+  - Ctl+$$mdi:keyboard-tab$$
+  - {t: ▽, type: trans}
+  - HOME
   - KP 7
-  - KP 8
+  - $$mdi:arrow-up$$
   - KP 9
-  - KP PLUS
-  - '6'
-  - '7'
-  - '8'
-  - '9'
-  - '0'
+  - PG UP
   - {t: ▽, type: trans}
-  - KP 4
-  - KP 5
-  - KP 6
-  - KP MINUS
-  - F6
-  - F7
-  - F8
-  - F9
-  - F10
+  - Gui+$$mdi:arrow-left$$
+  - Gui+$$mdi:arrow-down$$
+  - Gui+$$mdi:arrow-right$$
   - {t: ▽, type: trans}
-  - KP 1
-  - KP 2
-  - KP 3
-  - KP ASTERISK
+  - END
+  - $$mdi:arrow-left$$
+  - $$mdi:arrow-down$$
+  - $$mdi:arrow-right$$
+  - PG DN
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - $$mdi:backspace-reverse$$
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - KP 0
-  - KP DOT
-  - KP DIVIDE
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -139,40 +139,36 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   tertiary_layer:
+  - ''''
+  - '"'
   - '!'
+  - '{'
+  - '}'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - '='
   - '@'
   - '#'
   - $
-  - '%'
-  - PAGE UP
-  - HOME
-  - UP ARROW
-  - END
-  - PRINTSCREEN
-  - ^
-  - '&'
-  - '*'
-  - (
-  - )
-  - PAGE DOWN
-  - $$mdi:arrow-left$$
-  - DOWN ARROW
-  - $$mdi:arrow-right$$
-  - SCROLLLOCK
-  - '`'
-  - ''''
-  - ;
   - '['
   - ']'
-  - {t: ▽, type: trans}
-  - '&mkp MB4'
-  - {t: ▽, type: trans}
-  - '&mkp MB5'
-  - PAUSE BREAK
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - '4'
+  - '5'
+  - '6'
+  - +
+  - '-'
+  - '%'
+  - '&'
+  - '|'
+  - ^
+  - '~'
+  - '1'
+  - '2'
+  - '3'
+  - '*'
+  - /
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -181,6 +177,10 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - ','
+  - .
+  - \
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -242,10 +242,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: held}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   - {type: held}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -276,3 +272,11 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+combos:
+- p: [9, 19]
+  k: '-'
+  l: [Default]
