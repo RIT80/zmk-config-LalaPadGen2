@@ -63,7 +63,7 @@
             bindings = <&kp>, <&kp>;
 
             #binding-cells = <2>;
-            flavor = "balanced";
+            flavor = "tap-preferred";
             tapping-term-ms = <500>;
             quick-tap-ms = <(-1)>;
             require-prior-idle-ms = <(-1)>;
@@ -78,6 +78,20 @@
 
             #binding-cells = <2>;
             flavor = "balanced";
+            tapping-term-ms = <500>;
+            quick-tap-ms = <(-1)>;
+            require-prior-idle-ms = <(-1)>;
+            hold-trigger-on-release;
+            hold-trigger-key-positions = <0 1 2 3 4 10 11 12 13 14 20 21 22 23 24>;
+        };
+
+        new_behavior: new_behavior {
+            compatible = "zmk,behavior-hold-tap";
+            label = "NEW_BEHAVIOR";
+            bindings = <&kp>, <&kp>;
+
+            #binding-cells = <2>;
+            flavor = "tap-preferred";
             tapping-term-ms = <500>;
             quick-tap-ms = <(-1)>;
             require-prior-idle-ms = <(-1)>;
