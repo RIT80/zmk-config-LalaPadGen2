@@ -1,11 +1,22 @@
 draw_config:
   dark_mode: auto
+  svg_extra_style: |
+    rect.key.modifier { fill: #f4a261; }
+    text.hold { fill: #f4a261; }
 
 parse_config:
   raw_binding_map:
     "&mkp LCLK": LCLK
     "&mkp RCLK": RCLK
     "&mkp MCLK": MCLK
+    "&kp LS(TAB)": "⇧+Tab"
+    "&kp LS(LC(TAB))": "⌃+⇧+Tab"
+    "&kp LC(TAB)": "⌃+Tab"
+    "&kp LG(TAB)": "⊞+Tab"
+    "&kp LG(UP)": "⊞+↑"
+    "&kp LG(DOWN)": "⊞+↓"
+    "&kp LG(LEFT)": "⊞+←"
+    "&kp LG(RIGHT)": "⊞+→"
     "&os_prt_sc_clipboard":  PrtClip
     "&bt BT_SEL 0":
       shifted: ""
@@ -37,16 +48,18 @@ parse_config:
     SPACE: $$mdi:keyboard-space$$
     ENTER: $$mdi:keyboard-return$$
     TAB: $$mdi:keyboard-tab$$
-    LCTRL: $$mdi:apple-keyboard-control$$
-    RCTRL: $$mdi:apple-keyboard-control$$
-    LEFT_SHIFT: $$mdi:apple-keyboard-shift$$
-    LSHFT: $$mdi:apple-keyboard-shift$$
-    RIGHT_SHIFT: $$mdi:apple-keyboard-shift$$
-    RSHFT: $$mdi:apple-keyboard-shift$$
-    LEFT_GUI: $$mdi:apple-keyboard-command$$
-    RIGHT_GUI: $$mdi:apple-keyboard-command$$
-    LEFT_ALT: $$mdi:apple-keyboard-option$$
-    RIGHT_ALT: $$mdi:apple-keyboard-option$$
+    LCTRL: { tap: $$mdi:apple-keyboard-control$$, type: modifier }
+    RCTRL: { tap: $$mdi:apple-keyboard-control$$, type: modifier }
+    LEFT_SHIFT: { tap: $$mdi:apple-keyboard-shift$$, type: modifier }
+    LSHFT: { tap: $$mdi:apple-keyboard-shift$$, type: modifier }
+    LSHIFT: { tap: $$mdi:apple-keyboard-shift$$, type: modifier }
+    RIGHT_SHIFT: { tap: $$mdi:apple-keyboard-shift$$, type: modifier }
+    RSHFT: { tap: $$mdi:apple-keyboard-shift$$, type: modifier }
+    RSHIFT: { tap: $$mdi:apple-keyboard-shift$$, type: modifier }
+    LEFT_GUI: { tap: '⊞', type: modifier }
+    RIGHT_GUI: { tap: '⊞', type: modifier }
+    LEFT_ALT: { tap: $$mdi:apple-keyboard-option$$, type: modifier }
+    RIGHT_ALT: { tap: $$mdi:apple-keyboard-option$$, type: modifier }
     LANGUAGE_1: 'あいう'
     LANGUAGE_2: 'ABC'
     UP: $$mdi:arrow-up$$
