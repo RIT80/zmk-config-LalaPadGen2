@@ -176,7 +176,9 @@ text.trans { fill: #7e8184; }
 path.combo { stroke: #7f7f7f; }
 
 }
-.key.modifier, .key.hold { fill: #f4a261; }
+text.key.modifier, use.key.modifier, text.key.hold, use.key.hold {
+  fill: #f4a261;
+}
 text.key.layer-activator { fill: #000; }
 text.key.bluetooth.hold { fill: #000; }
 </style>
