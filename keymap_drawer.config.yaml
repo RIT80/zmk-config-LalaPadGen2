@@ -1,18 +1,19 @@
 draw_config:
   dark_mode: auto
   svg_extra_style: |
-    rect.key.modifier { fill: #f4a261; }
-    text.hold { fill: #f4a261; }
+    .key.modifier, .key.hold { fill: #f4a261; }
+    text.key.layer-activator { fill: #000; }
+    text.key.bluetooth.hold { fill: #000; }
 
 parse_config:
   raw_binding_map:
     "&mkp LCLK": LCLK
     "&mkp RCLK": RCLK
     "&mkp MCLK": MCLK
-    "&kp LS(TAB)": "⇧+Tab"
-    "&kp LS(LC(TAB))": "⌃+⇧+Tab"
-    "&kp LC(TAB)": "⌃+Tab"
-    "&kp LG(TAB)": "⊞+Tab"
+    "&kp LS(TAB)": "⇧+⇥"
+    "&kp LS(LC(TAB))": "⌃+⇧+⇥"
+    "&kp LC(TAB)": "⌃+⇥"
+    "&kp LG(TAB)": "⊞+⇥"
     "&kp LG(UP)": "⊞+↑"
     "&kp LG(DOWN)": "⊞+↓"
     "&kp LG(LEFT)": "⊞+←"
@@ -22,22 +23,27 @@ parse_config:
       shifted: ""
       tap: $$mdi:bluetooth-connect$$
       hold: 1
+      type: bluetooth
     "&bt BT_SEL 1":
       shifted: ""
       tap: $$mdi:bluetooth-connect$$
       hold: 2
+      type: bluetooth
     "&bt BT_SEL 2":
       shifted: ""
       tap: $$mdi:bluetooth-connect$$
       hold: 3
+      type: bluetooth
     "&bt BT_SEL 3":
       shifted: ""
       tap: $$mdi:bluetooth-connect$$
       hold: 4
+      type: bluetooth
     "&bt BT_SEL 4":
       shifted: ""
       tap: $$mdi:bluetooth-connect$$
       hold: 5
+      type: bluetooth
   zmk_combos:
     combo_minus: { align: mid }
   zmk_keycode_map:
