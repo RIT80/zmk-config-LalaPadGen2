@@ -12,14 +12,14 @@ layers:
   - O
   - P
   - {t: A, h: '$$mdi:apple-keyboard-control$$'}
-  - {t: S, h: LGUI}
+  - {t: S, h: ⊞}
   - {t: D, h: '$$mdi:apple-keyboard-option$$'}
   - {t: F, h: '$$mdi:apple-keyboard-shift$$'}
   - G
   - H
-  - {t: J, h: RSHIFT}
+  - {t: J, h: '$$mdi:apple-keyboard-shift$$'}
   - {t: K, h: '$$mdi:apple-keyboard-option$$'}
-  - {t: L, h: '$$mdi:apple-keyboard-command$$'}
+  - {t: L, h: ⊞}
   - {t: ;, h: '$$mdi:apple-keyboard-control$$'}
   - {t: Z, h: '$$mdi:apple-keyboard-shift$$'}
   - X
@@ -30,8 +30,8 @@ layers:
   - M
   - ','
   - .
-  - {t: /, h: RSHIFT}
-  - $$mdi:apple-keyboard-control$$
+  - {t: /, h: '$$mdi:apple-keyboard-shift$$'}
+  - {t: '$$mdi:apple-keyboard-control$$', type: modifier}
   - (
   - )
   - {t: ABC, h: arrow}
@@ -61,19 +61,19 @@ layers:
   - MCLK
   - '&mkp MB4'
   - '&mkp MB5'
-  - Gui+$$mdi:keyboard-tab$$
+  - ⊞+Tab
   - Gui+D
-  - $$mdi:apple-keyboard-control$$
+  - {t: '$$mdi:apple-keyboard-control$$', type: modifier}
   - '&mkp MB4'
   - '&mkp MB5'
-  - Gui+$$mdi:keyboard-tab$$
+  - ⊞+Tab
   - Gui+D
-  - $$mdi:apple-keyboard-control$$
+  - {t: '$$mdi:apple-keyboard-control$$', type: modifier}
   arrow:
   - {t: ▽, type: trans}
-  - Sft+Ctl+$$mdi:keyboard-tab$$
-  - Gui+$$mdi:arrow-up$$
-  - Ctl+$$mdi:keyboard-tab$$
+  - ⌃+⇧+Tab
+  - ⊞+↑
+  - ⌃+Tab
   - {t: ▽, type: trans}
   - HOME
   - '&mkp MB4'
@@ -81,9 +81,9 @@ layers:
   - '&mkp MB5'
   - PG UP
   - {t: ▽, type: trans}
-  - Gui+$$mdi:arrow-left$$
-  - Gui+$$mdi:arrow-down$$
-  - Gui+$$mdi:arrow-right$$
+  - ⊞+←
+  - ⊞+↓
+  - ⊞+→
   - {t: ▽, type: trans}
   - END
   - $$mdi:arrow-left$$
@@ -140,34 +140,34 @@ layers:
   - {t: ▽, type: trans}
   sub:
   - ''''
-  - Sft+"
-  - Sft+!
-  - Sft+{
-  - Sft+}
+  - '"'
+  - '!'
+  - '{'
+  - '}'
   - '7'
   - '8'
   - '9'
   - '0'
   - '='
-  - Sft+@
-  - Sft+#
-  - Sft+$
+  - '@'
+  - '#'
+  - $
   - '['
   - ']'
   - '4'
   - '5'
   - '6'
-  - Sft++
+  - +
   - '-'
-  - Sft+%
-  - Sft+&
-  - Sft+|
+  - '%'
+  - '&'
+  - '|'
   - ^
   - '~'
   - '1'
   - '2'
   - '3'
-  - Sft+*
+  - '*'
   - /
   - '`'
   - {t: ▽, type: trans}
