@@ -28,7 +28,7 @@ parse_config:
       tap: $$mdi:bluetooth-connect$$
       hold: 5
   zmk_combos:
-    combo_minus: { align: top, o: 0.15 }
+    combo_minus: { align: mid }
   zmk_keycode_map:
     ESCAPE: ESC
     BACKSPACE: $$mdi:backspace$$

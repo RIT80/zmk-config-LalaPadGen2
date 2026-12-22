@@ -86,7 +86,7 @@
         };
 
         arrow {
-            display-name = "secondary_layer";
+            display-name = "arrow";
             bindings = <
 &trans  &kp LS(LC(TAB))  &kp LG(UP)    &kp LC(TAB)    &trans                  &kp HOME  &mkp MB4  &kp UP    &mkp MB5   &kp PG_UP
 &trans  &kp LG(LEFT)     &kp LG(DOWN)  &kp LG(RIGHT)  &trans                  &kp END   &kp LEFT  &kp DOWN  &kp RIGHT  &kp PG_DN
@@ -99,7 +99,7 @@
         };
 
         sub {
-            display-name = "tertiary_layer";
+            display-name = "sub";
             bindings = <
 &kp SQT        &kp LS(DOUBLE_QUOTES)  &kp LS(EXCL)  &kp LS(LBRC)  &kp LS(RBRC)                  &kp N7  &kp N8  &kp N9     &kp N0            &kp EQUAL
 &kp LS(AT)     &kp LS(POUND)          &kp LS(DLLR)  &kp LBKT      &kp RBKT                      &kp N4  &kp N5  &kp N6     &kp LS(PLUS)      &kp MINUS
@@ -112,7 +112,7 @@
         };
 
         SYSTEM_LAYER {
-            display-name = "system_layer";
+            display-name = "system";
             bindings = <
 &kp F1   &kp F2   &kp F3   &kp F4   &kp F5                   &out OUT_TOG                   &bt BT_SEL 0                   &bt BT_SEL 1                   &bt BT_SEL 2                   &bt BT_SEL 3
 &kp F6   &kp F7   &kp F8   &kp F9   &kp F10                  &sys_reset                     &bootloader                    &bt BT_CLR                     &bt BT_CLR_ALL                 &trans
