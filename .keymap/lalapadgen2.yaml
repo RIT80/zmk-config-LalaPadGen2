@@ -61,19 +61,19 @@ layers:
   - MCLK
   - '&mkp MB4'
   - '&mkp MB5'
-  - ⊞+Tab
+  - ⊞+⇥
   - Gui+D
   - {t: '$$mdi:apple-keyboard-control$$', type: modifier}
   - '&mkp MB4'
   - '&mkp MB5'
-  - ⊞+Tab
+  - ⊞+⇥
   - Gui+D
   - {t: '$$mdi:apple-keyboard-control$$', type: modifier}
   arrow:
   - {t: ▽, type: trans}
-  - ⌃+⇧+Tab
+  - ⌃+⇧+⇥
   - ⊞+↑
-  - ⌃+Tab
+  - ⌃+⇥
   - {t: ▽, type: trans}
   - HOME
   - '&mkp MB4'
@@ -214,10 +214,10 @@ layers:
   - F4
   - F5
   - OUT TOG
-  - {t: '$$mdi:bluetooth-connect$$', h: '1'}
-  - {t: '$$mdi:bluetooth-connect$$', h: '2'}
-  - {t: '$$mdi:bluetooth-connect$$', h: '3'}
-  - {t: '$$mdi:bluetooth-connect$$', h: '4'}
+  - {t: '$$mdi:bluetooth-connect$$', h: '1', type: bluetooth}
+  - {t: '$$mdi:bluetooth-connect$$', h: '2', type: bluetooth}
+  - {t: '$$mdi:bluetooth-connect$$', h: '3', type: bluetooth}
+  - {t: '$$mdi:bluetooth-connect$$', h: '4', type: bluetooth}
   - F6
   - F7
   - F8
