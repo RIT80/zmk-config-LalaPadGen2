@@ -1,7 +1,9 @@
 draw_config:
   dark_mode: auto
   svg_extra_style: |
-    .key.modifier, .key.hold { fill: #f4a261; }
+    text.key.modifier, use.key.modifier, text.key.hold, use.key.hold {
+      fill: #f4a261;
+    }
     text.key.layer-activator { fill: #000; }
     text.key.bluetooth.hold { fill: #000; }
 
